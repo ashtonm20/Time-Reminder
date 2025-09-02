@@ -1,0 +1,39 @@
+# Enter a number between 0 and 23
+time = input("Enter a number between 0 and 23: ")
+# Check if the input is a number
+if time.isdigit():
+    # Convert the input to an integer
+    time = int(time)
+     # Check if the number is outside valid range
+    if time < 0 or time > 23:
+     print("Sorry, I don't recognize that")
+    # Check if time is less than 8
+    elif time < 8:
+        print("too early to get up")
+    # Check if time is less than 12
+    elif time < 12:
+        print("Good morning")
+    # Check if time is less than 14
+    elif time < 14:
+        print("Lunch time!")
+    # Check if time is less than 18
+    elif time < 18:
+        print("Good afternoon")
+    # Check if time is exactly 18
+    elif time == 18:
+        print("Tea Time")
+    # Check if time is less than 19
+    elif time < 19:
+        print("Good evening")
+    # Check if time is less than 22
+    elif time < 22:
+        print("Nearly bedtime")
+    # Check if time is exactly 23
+    elif time == 23:
+        print("Good night!")
+    else:
+        # Other numbers not covered
+        print("Sorry, I don't recognize that")
+else:
+    # If the input is not a number
+    print("Sorry, I don't recognize that")
